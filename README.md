@@ -121,7 +121,7 @@ npm start
 
 **Reshma**
 
-GitHub: https://github.com/RESHMA1415
+HOSTING : https://dice-roll-react-project.netlify.app/
 
 ---
 
