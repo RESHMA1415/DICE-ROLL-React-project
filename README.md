@@ -81,31 +81,7 @@ Run the project:
 npm start
 ```
 
----
 
-## 📸 Screenshots
-
-### Home Page
-
-*Add your project screenshot here.*
-
-### Counter Working
-
-*Add another screenshot showing the counter in action.*
-
----
-
-## 📖 React Concepts Used
-
-* Functional Components
-* JSX
-* useState Hook
-* Event Handling
-* Conditional Rendering
-* Dynamic Styling
-* Responsive Design
-
----
 
 ## 🚀 Future Enhancements
 
